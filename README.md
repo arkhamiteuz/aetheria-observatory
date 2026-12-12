@@ -43,3 +43,7 @@ Image-level credits and source links are in `src/data/observations.ts` and visib
 - The Earth combines a [World Atlas](https://github.com/topojson/world-atlas) 2048 × 1024 map with locally bundled [Three.js Earth texture assets](https://github.com/mrdoob/three.js/tree/dev/examples/textures/planets), including NASA Blue Marble and night-light imagery. Cloud texture movement is illustrative.
 - Additional deep-sky targets include the [Lagoon Nebula (ESO)](https://www.hq.eso.org/public/images/potw1016a/) and the [Horsehead dark dust nebula (SIMBAD)](https://simbad.harvard.edu/simbad/sim-id?Ident=Barnard+33).
 - Telescope materials, deep-sky brightness response, spacecraft attitude, and camera noise are procedural. Their presentation approximates observing conditions. The optical field, projected satellite motion, physical telescope formulas, and Galilean moon positions use the selected time and settings. The exposures and PNG exports are simulated astrophotographs.
+
+## License
+
+The project source code is licensed under the [MIT License](LICENSE). Third-party images, textures, and datasets follow the source terms and credits in [Observation archive](#observation-archive) and [Data and precision](#data-and-precision).
