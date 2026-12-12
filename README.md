@@ -2,6 +2,12 @@
 
 A local-first orbital tracker, topocentric sky dome, real observation viewer, and astrophotography simulator.
 
+## Preview
+
+[Open live demo](https://arkhamiteuz.github.io/aetheria-observatory/)
+
+[![Aetheria Observatory interface](docs/preview.jpg)](https://arkhamiteuz.github.io/aetheria-observatory/)
+
 ## Run
 
 Requires Node.js 22.12+ or a current Node.js LTS release, npm, and a WebGL 2–capable browser.
